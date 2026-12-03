@@ -79,7 +79,7 @@
           "Mod+Page_Down".action.focus-monitor-down = [ ];
 
           # tiling
-          "Mod+y".action.toggle-window-floating = [ ];
+          "Mod+y".action.switch-focus-between-floating-and-tiling = [ ];
           "Mod+Shift+y".action.toggle-window-floating = [ ];
 
           # overview
