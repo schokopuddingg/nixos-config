@@ -7,9 +7,9 @@
 
   home.file.".cache/noctalia/wallpapers.json" = {
     text = builtins.toJSON {
-      defaultWallpaper = "/home/schokopuddingg/nixos-config/nix/static/img/wallpapers/white-pink-logo.png";
+      defaultWallpaper = "/home/schokopuddingg/nixos-config/nix/static/img/wallpapers/HD6-Tonregie.png";
       wallpapers = {
-        "DP-1" = "/home/schokopuddingg/nixos-config/nix/static/img/wallpapers/white-pink-logo.png";
+        "DP-1" = "/home/schokopuddingg/nixos-config/nix/static/img/wallpapers/HD6-Tonregie.png";
       };
     };
   };
