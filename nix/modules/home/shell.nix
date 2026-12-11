@@ -67,7 +67,7 @@
     daemon.enable = true;
     settings = {
       style = "auto";
-      serch_mode = "skim";
+      search_mode = "fuzzy";
       stats.common_prefix = [
         "sudo"
         "run0"
