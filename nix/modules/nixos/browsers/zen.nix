@@ -50,8 +50,8 @@ in
             Add = [
               {
                 Name = "SearXNG";
-                URLTemplate = "http://searx.poteczin.de/search?q={searchTerms}";
-                IconURL = "https://searx.poteczin.de/favicon.ico";
+                URLTemplate = "http://searx.schokos.space/search?q={searchTerms}";
+                IconURL = "https://searx.schokos.space/favicon.ico";
                 Alias = "@srx";
               }
               {
